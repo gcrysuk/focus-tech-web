@@ -1,0 +1,28 @@
+# FocusTech
+
+> FocusTech SAS es una empresa de Zárate, Buenos Aires, Argentina, que desarrolla
+> software a medida y administra infraestructura IT on-premise y en la nube
+> (AWS, Microsoft Azure, Google Cloud y Oracle Cloud OCI).
+
+## Servicios
+- Software a medida: sistemas de gestión, plataformas SaaS, sitios web y tiendas online, integraciones.
+- Infraestructura: servidores Linux, virtualización, redes, VPN y backups automatizados.
+- Cloud: migración, configuración y administración en AWS, Azure, Google Cloud y Oracle OCI; arquitecturas híbridas y control de costos.
+- Consultoría: arquitectura, bases de datos, seguridad y continuidad del negocio.
+
+## Cómo trabajamos
+Diagnóstico sin cargo, propuesta por escrito, implementación con entregas parciales y soporte con monitoreo y backups.
+
+## Proyectos
+- APIBA: sitio web institucional con noticias autoadministrables. https://apiba.com.ar/
+- Sanatorio Azul: desarrollo y mantenimiento del sitio web. https://sanatorioazul.com.ar/
+- Cacevial: landing page para fábrica de viviendas premoldeadas, con hosting y SSL. https://cacevial.com.ar/
+- Mi Estudio: producto propio, SaaS de gestión para estudios jurídicos. https://miestudio.focustech.com.ar
+- Marioska: tienda online y sistema de gestión para una boutique. https://marioska.com.ar
+- El Pinar de La Lucila: sitio con reservas online de cabañas. https://elpinardelalucila.com.ar/
+
+## Contacto
+- Dirección: Pellegrini 2136, Zárate, Buenos Aires, Argentina
+- Teléfono / WhatsApp: +54 9 3487 534614
+- Email: info-ventas@focustech.com.ar
+- Web: https://focustech.com.ar/
