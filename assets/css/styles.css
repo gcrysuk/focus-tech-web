@@ -137,3 +137,5 @@ h1, h2 { color:#ffffff; }
 .btn-cta:hover { background:#ff6a2b; color:#fff; }
 .lead { color:#c9d1e6; }
 .cta-final { background:linear-gradient(135deg,#1a2550,#121a33); border:1px solid #2c3a66; }
+.paso-num { font-size:1.6rem; font-weight:800; color:#fe4900; margin-bottom:.4rem; }
+.bg-body-tertiary { background-color:#161d2e !important; }
