@@ -22,7 +22,7 @@ Diagnóstico sin cargo, propuesta por escrito, implementación con entregas parc
 - El Pinar de La Lucila: sitio con reservas online de cabañas. https://elpinardelalucila.com.ar/
 
 ## Contacto
-- Dirección: Pellegrini 2136, Zárate, Buenos Aires, Argentina
+- Ubicación: Zárate, Buenos Aires, Argentina. Atendemos en Zárate, Campana, Escobar, Pilar, Baradero y San Pedro, y en forma remota.
 - Teléfono / WhatsApp: +54 9 3487 534614
 - Email: info-ventas@focustech.com.ar
 - Web: https://focustech.com.ar/
